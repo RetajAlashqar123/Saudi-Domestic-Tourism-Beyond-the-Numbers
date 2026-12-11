@@ -46,7 +46,7 @@ The Tableau packaged workbook (`.twbx`) contains the visualizations and embedded
 
 Check the dataset's original licensing and permissions before redistributing the cleaned CSV or the packaged workbook, which includes source data. This project does not claim that the dataset is an official government microdata release.
 
-
+![Saudi Domestic Tourism Dashboard](images/Saudi_Domestic_Tourism_Dashboard.png)
 
 ## Project context
 
